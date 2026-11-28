@@ -98,51 +98,6 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <head>
-
-          <Script
-    id="GTM-THGJLFR9"
-    strategy="beforeInteractive"
-    dangerouslySetInnerHTML={{
-      __html: `
-        (function(w,d,s,l,i){
-          w[l]=w[l]||[];
-          w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});
-          var f=d.getElementsByTagName(s)[0],
-              j=d.createElement(s),
-              dl=l!='dataLayer'?'&l='+l:'';
-          j.async=true;
-          j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
-          f.parentNode.insertBefore(j,f);
-        })(window,document,'script','dataLayer','GTM-THGJLFR9');
-      `,
-    }}
-  />
-
-        <Script
-  id="AW-18556093589"
-  strategy="beforeInteractive"
-  dangerouslySetInnerHTML={{
-    __html: `
-      function gtag_report_conversion(url) {
-        var callback = function () {
-          if (typeof(url) != 'undefined') {
-            window.location = url;
-          }
-        };
-
-        gtag('event', 'conversion', {
-          'send_to': 'AW-18556093589/YIkiCOqzgsEdEJWJnpBF',
-          'event_callback': callback
-        });
-
-        return false;
-      }
-    `,
-  }}
-/>
-
-
-
         {/* Anti-flash inline script to disable splash screen instantly on repeat visits before body paint */}
         <script
           dangerouslySetInnerHTML={{
@@ -157,13 +112,56 @@ export default function RootLayout({
             `
           }}
         />
-        
       </head>
       <body className="min-h-screen flex flex-col font-sans" suppressHydrationWarning>
         {/* ========================================================================= */}
         {/* MARKETING, SEO & ADS TRACKING SCRIPTS (PASTE META PIXEL & GTM HERE)       */}
         {/* NOTICE: DO NOT MODIFY, MOVE, OR REMOVE ANY OTHER LINES OF CODE ON THIS PAGE*/}
         {/* ========================================================================= */}
+
+        {/* Google Tag Manager */}
+        <Script
+          id="GTM-THGJLFR9"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `
+              (function(w,d,s,l,i){
+                w[l]=w[l]||[];
+                w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});
+                var f=d.getElementsByTagName(s)[0],
+                    j=d.createElement(s),
+                    dl=l!='dataLayer'?'&l='+l:'';
+                j.async=true;
+                j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+                f.parentNode.insertBefore(j,f);
+              })(window,document,'script','dataLayer','GTM-THGJLFR9');
+            `,
+          }}
+        />
+
+        {/* Google Ads Conversion Script */}
+        <Script
+          id="AW-18556093589"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `
+              function gtag_report_conversion(url) {
+                var callback = function () {
+                  if (typeof(url) != 'undefined') {
+                    window.location = url;
+                  }
+                };
+                if (typeof gtag === 'function') {
+                  gtag('event', 'conversion', {
+                    'send_to': 'AW-18556093589/YIkiCOqzgsEdEJWJnpBF',
+                    'event_callback': callback
+                  });
+                }
+                return false;
+              }
+            `,
+          }}
+        />
 
        
         <GoogleAnalytics />
