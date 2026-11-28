@@ -36,9 +36,12 @@ yarn-error.log*
 # vercel
 .vercel
 
-# archives
+# archives & documents
 *.zip
 *.tar.gz
+*.pdf
+generate-pdf.js
+handover-template.html
 
 # typescript
 *.tsbuildinfo
