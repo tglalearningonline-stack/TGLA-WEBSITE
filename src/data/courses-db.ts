@@ -939,6 +939,26 @@ export const japaneseFaqs: FAQItem[] = [
 
 export const spokenEnglishFaqs: FAQItem[] = [
   {
+    id: "faq-spk-d1",
+    question: "What is the duration of the Spoken English Program?",
+    answer: "The core module is for 3 months, and there is an optional add-on of 2 months. Your counsellor recommends the right module for you after assessing your diagnostic baseline."
+  },
+  {
+    id: "faq-spk-d2",
+    question: "Are the online sessions live?",
+    answer: "Yes, they are live and synchronous. We provide speaking rooms, recorded lectures and digital assessment of assignments."
+  },
+  {
+    id: "faq-spk-d3",
+    question: "Is it suitable for a beginner?",
+    answer: "Yes, we conduct a diagnostic test for every new student, and levels range from A1 to C2, so you can begin from wherever you are."
+  },
+  {
+    id: "faq-spk-d4",
+    question: "Where is your campus located?",
+    answer: "Our Training Center is located at Plot No 20, Sector 12, Dwarka, New Delhi 110078. Call 011 4058 3726 for batch timing confirmation."
+  },
+  {
     id: "faq-spk-1",
     question: "How is the 3-level Spoken English course structured?",
     answer: "The course spans 3 months across three progressive levels: Level 1 Beginner (A1→A2, core grammar & basic usage), Level 2 Intermediate (B1→B2, speaking activities & writing skills), and Level 3 Advanced (C1→C2, reading, listening, advanced speaking/writing, and a Capstone Interview Preparation module). Batches run 3–4 sessions per week with assessments at the end of each level."
@@ -1000,6 +1020,16 @@ export const ieltsFaqs: FAQItem[] = [
     id: "faq-ielts-6",
     question: "What is the batch size and speaking evaluation model?",
     answer: "Batches have strictly 5 to 7 students. Every learner receives daily 1-on-1 speaking interview evaluations with recorded feedback and examiner band scoring rubrics."
+  },
+  {
+    id: "faq-ielts-7",
+    question: "Is IELTS coaching at TGLA beginner friendly?",
+    answer: "Yes, everyone starts with a diagnostic baseline, so your plan starts at your existing English level."
+  },
+  {
+    id: "faq-ielts-8",
+    question: "What do I get when I join the IELTS course?",
+    answer: "You get Cambridge past papers, unlimited mock tests, and daily essay corrections. Your counsellor also talks about fees and EMI in the free session."
   }
 ];
 
@@ -1095,8 +1125,9 @@ export const coursesList: Course[] = [
     id: "crs-german",
     slug: "german-language",
     title: "German Language Program (A1 - C2)",
-    metaTitle: "German Language Classes (A1 - C2) | Goethe & TELC Exam Prep | TGLA",
-    metaDescription: "Learn German from certified instructors at TGLA. Level-wise courses (A1 to C2) tailored for Goethe/TELC certification, Ausbildung, and German university admissions.",
+    metaTitle: "German Language Classes in Delhi, India (Offline & Online)",
+    metaDescription: "Join TGLA German classes from A1 to C2, online or in Dwarka, Delhi. Goethe and telc exam prep, batches of 5-7 and mock tests. Book a free level check.",
+    keywords: ["German language course", "German classes in Delhi", "German language course in India", "online German classes", "German classes in Dwarka", "German speaking classes", "German classes in Delhi with fees", "Goethe exam preparation", "telc coaching", "learn German A1 to C2", "TGLA German course"],
     shortDescription: "Learn German with confidence through structured learning, practical communication, Goethe exam preparation, and career pathways in Germany at The Global Language Academy.",
     longDescription: "Master German grammar, listening, and speaking through our specialized immersion methodology. Designed to take candidates from absolute beginners (A1) to advanced proficiency (C2), this program focuses on building functional communication skills alongside rigorous Goethe and TELC exam preparation.",
     durationLabel: "2 to 18 Months",
@@ -1225,8 +1256,9 @@ export const coursesList: Course[] = [
     id: "crs-japanese",
     slug: "japanese-language",
     title: "Japanese Language Program (N5 - N1)",
-    metaTitle: "Japanese Language Classes (JLPT) in Delhi | TGLA",
-    metaDescription: "Master Japanese with confidence. Structured 25-lesson curriculum and JLPT N5 to N1 exam preparation with certified trainers at TGLA in Delhi NCR.",
+    metaTitle: "Japanese Language Course in Delhi, India (Online & Offline)",
+    metaDescription: "Learn Japanese with TGLA, online or in Dwarka, Delhi. JLPT N5 to N1 preparation, speaking practice and batches of 5–7 students. Book a free session.",
+    keywords: ["Japanese language course", "Japanese language classes in Delhi", "online Japanese course in India", "Japanese classes in Dwarka", "Japanese speaking classes", "JLPT coaching", "JLPT N5 to N1 classes", "learn Japanese online", "Japanese certification course", "TGLA Japanese course", "Japanese language courses in Delhi, India"],
     shortDescription: "Learn Japanese with confidence through structured learning, practical communication, cultural understanding, and real-world skills at The Global Language Academy.",
     longDescription: "The Japanese Language Course at The Global Language Academy is a structured 25-lesson program developing speaking, listening, reading, and writing, including hiragana, katakana, and kanji, along with practical grammar, useful vocabulary, and JLPT preparation from N5 to N1.",
     durationLabel: "25 Lessons + Final Test",
@@ -1297,8 +1329,9 @@ export const coursesList: Course[] = [
     id: "crs-spoken-english",
     slug: "spoken-english",
     title: "Spoken English Program (A1 - C2)",
-    metaTitle: "Spoken English & Fluency Coaching in Delhi NCR | TGLA",
-    metaDescription: "Boost English speaking fluency, grammar, pronunciation, and corporate presentation skills at TGLA. Interactive group discussions and 1-on-1 personalized labs.",
+    metaTitle: "Spoken English Course in Delhi, India (Online & Offline) | TGLA",
+    metaDescription: "Speak English with confidence at TGLA. A1 to C2 classes in Dwarka, Delhi and online, with 5-7 students per batch and daily speaking. Book a free session.",
+    keywords: ["spoken English course", "English speaking course in Delhi", "spoken English classes in Dwarka", "online English speaking classes in India", "best spoken English institute in Delhi", "basic spoken English class", "personality development classes in Delhi", "English speaking course fees in Delhi", "TGLA spoken English"],
     shortDescription: "Improve your fluency, build confidence and master real-life communication with our Spoken English Course. Your Voice. A Brighter Tomorrow.",
     longDescription: "The Spoken English Course at The Global Language Academy is a structured 3-month program (A1 to C2) covering grammar, speaking, writing, reading, listening, and an advanced Capstone Interview Preparation module, with an optional 2-month executive Personality Development add-on for working professionals.",
     durationLabel: "3 Months (Core) + 2 Months (Add-On)",
@@ -1383,8 +1416,9 @@ export const coursesList: Course[] = [
     id: "crs-ielts",
     slug: "ielts-preparation",
     title: "IELTS Preparation Program (Band 7.5+)",
-    metaTitle: "IELTS Coaching in Delhi NCR (Band 7.5+) | TGLA Masterclass",
-    metaDescription: "Master IELTS Academic & General Training with Cambridge Books 1-18, unlimited mock tests, 1-on-1 speaking evaluation, and examiner essay corrections.",
+    metaTitle: "IELTS Coaching Classes & Courses in Delhi, India | TGLA",
+    metaDescription: "TGLA offers IELTS coaching in Dwarka, Delhi and online across India, with batches of 5-7, essay correction and full mock tests. Book free counselling.",
+    keywords: ["IELTS coaching", "IELTS coaching in Delhi", "best IELTS coaching in India", "IELTS classes in Delhi", "IELTS coaching in Dwarka", "online IELTS classes in India", "IELTS exam preparation course", "computer delivered IELTS practice", "IELTS mock tests", "TGLA IELTS coaching"],
     shortDescription: "Everything you need to prepare, practise, and achieve your target band score in IELTS Academic & General Training.",
     longDescription: "IELTS (International English Language Testing System) is jointly owned and managed by the British Council, IDP: IELTS Australia, and Cambridge Assessment English. Accepted by 11,000+ organisations worldwide across 140+ countries. Our comprehensive coaching program provides Cambridge-affiliated materials (Books 1–18), task-specific strategy guides, unlimited offline & CDI computer mock tests, and personalised band score roadmaps targeting Band 7.5+ and 8.0+.",
     durationLabel: "2 - 3 Months",
@@ -1456,8 +1490,9 @@ export const coursesList: Course[] = [
     id: "crs-pte",
     slug: "pte-academic",
     title: "PTE Strategy Program (Score 79+)",
-    metaTitle: "PTE Strategy Coaching in Delhi NCR (Target 79+) | TGLA",
-    metaDescription: "Master all 20 PTE task types with AI-scored mock tests, official Pearson study material, and personalized diagnostic score roadmaps. Results in 48 hours.",
+    metaTitle: "PTE Courses in Delhi | PTE Classes in India (Online & Offline)",
+    metaDescription: "Prepare for PTE Academic with TGLA, online or in Dwarka, Delhi. Batches of 5–7, Pearson practice material and 8+ mock tests. Book a free consultation.",
+    keywords: ["PTE coaching", "PTE online classes", "PTE coaching in Delhi", "PTE coaching in Dwarka", "PTE classes in India", "PTE Academic preparation", "PTE UKVI coaching", "PTE mock tests", "PTE 79+ coaching", "TGLA PTE classes"],
     shortDescription: "Everything you need to prepare, practice, and achieve your target score (65+ to 79+) in PTE Academic & PTE UKVI.",
     longDescription: "PTE (Pearson Test of English) is a 100% computer-based, AI-scored English language proficiency test developed by Pearson PLC and accepted by 3,000+ universities (Harvard, Yale, INSEAD, UK/Australia) and immigration departments for Australia, UK, and New Zealand. Our comprehensive preparation program focuses on task-specific strategies across all 20 question types, official Pearson practice platforms, speaking templates, essay frameworks, and AI-graded mock simulations delivering results within 48 hours.",
     durationLabel: "1 - 3 Months",

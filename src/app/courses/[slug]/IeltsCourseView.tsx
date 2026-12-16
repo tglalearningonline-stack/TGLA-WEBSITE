@@ -48,6 +48,8 @@ import FAQAccordion from '@/components/FAQAccordion';
 import { IeltsLeadForm } from '@/features/lead-capture/components/CourseEnrollmentForm';
 import FacultyCard from '@/components/FacultyCard';
 import FormattedTitle from '@/components/FormattedTitle';
+import CoursePageContent from '@/components/courses/CoursePageContent';
+import { ieltsContent } from '@/data/course-page-content';
 
 interface IeltsCourseViewProps {
   course: Course;
@@ -416,8 +418,11 @@ export default function IeltsCourseView({ course, relatedCourses }: IeltsCourseV
                 <span className="text-xs sm:text-sm font-extrabold uppercase tracking-widest text-slate-400 block mb-1.5">
                   The Global Language Academy
                 </span>
-                <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-display leading-tight text-white tracking-tight">
-                  <FormattedTitle title={course.title} bracketClassName="text-2xl sm:text-3xl lg:text-4xl text-white font-bold mt-1 sm:mt-2" />
+                <p className="text-xs sm:text-sm font-extrabold uppercase tracking-widest text-purple-hero">
+                  <FormattedTitle title={course.title} bracketClassName="ml-2" />
+                </p>
+                <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold font-display leading-tight text-white tracking-tight">
+                  {ieltsContent.h1}
                 </h1>
               </div>
 
@@ -496,6 +501,11 @@ export default function IeltsCourseView({ course, relatedCourses }: IeltsCourseV
           </div>
         </div>
       </section>
+
+      {/* ========================================================= */}
+      {/* LONG-FORM PAGE CONTENT (src/data/course-page-content.ts)  */}
+      {/* ========================================================= */}
+      <CoursePageContent content={ieltsContent} />
 
       {/* 2. SECTION 1: WHAT IS IELTS & IELTS AT A GLANCE */}
       <section id="overview" className="bg-white dark:bg-[#020a16] py-16 sm:py-24 border-b border-slate-200 dark:border-slate-800 transition-colors duration-300">

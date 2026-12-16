@@ -49,6 +49,7 @@ export interface Course {
   title: string;
   metaTitle: string;
   metaDescription: string;
+  keywords?: string[];
   shortDescription: string;
   longDescription: string;
   durationLabel: string;

@@ -47,6 +47,8 @@ import FAQAccordion from '@/components/FAQAccordion';
 import { SpokenEnglishLeadForm } from '@/features/lead-capture/components/CourseEnrollmentForm';
 import FacultyCard from '@/components/FacultyCard';
 import FormattedTitle from '@/components/FormattedTitle';
+import CoursePageContent from '@/components/courses/CoursePageContent';
+import { spokenEnglishContent } from '@/data/course-page-content';
 
 interface SpokenEnglishCourseViewProps {
   course: Course;
@@ -389,8 +391,11 @@ export default function SpokenEnglishCourseView({ course, relatedCourses }: Spok
               </div>
               
               <div className="flex flex-col gap-2">
-                <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-display leading-tight text-white tracking-tight">
-                  <FormattedTitle title={course.title} bracketClassName="text-2xl sm:text-3xl lg:text-4xl text-white font-bold mt-1 sm:mt-2" />
+                <p className="text-xs sm:text-sm font-extrabold uppercase tracking-widest text-purple-hero">
+                  <FormattedTitle title={course.title} bracketClassName="ml-2" />
+                </p>
+                <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold font-display leading-tight text-white tracking-tight">
+                  {spokenEnglishContent.h1}
                 </h1>
                 <p className="text-base sm:text-xl font-bold font-display text-purple-hero">
                   Empowering Communication. Building Global Opportunities.
@@ -470,6 +475,11 @@ export default function SpokenEnglishCourseView({ course, relatedCourses }: Spok
           </div>
         </div>
       </section>
+
+      {/* ========================================================= */}
+      {/* LONG-FORM PAGE CONTENT (src/data/course-page-content.ts)  */}
+      {/* ========================================================= */}
+      <CoursePageContent content={spokenEnglishContent} />
 
       {/* ========================================================= */}
       {/* 2. THREE CORE BENEFITS BANNER                             */}

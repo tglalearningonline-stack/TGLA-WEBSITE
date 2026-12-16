@@ -10,6 +10,8 @@ import TestimonialCard from '@/components/TestimonialCard';
 import FAQAccordion from '@/components/FAQAccordion';
 import GermanLeadForm from '@/features/lead-capture/components/GermanLeadForm';
 import FormattedTitle from '@/components/FormattedTitle';
+import CoursePageContent from '@/components/courses/CoursePageContent';
+import { germanContent } from '@/data/course-page-content';
 
 interface GermanCourseViewProps {
   course: Course;
@@ -653,8 +655,11 @@ export default function GermanCourseView({ course, relatedCourses }: GermanCours
                 <img src="/images/german-flag-ribbon.png" alt="German Ribbon" className="h-6 object-contain select-none pointer-events-none hidden sm:block animate-pulse-slow" />
               </div>
               
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-display leading-tight text-white tracking-tight">
-                <FormattedTitle title={course.title} bracketClassName="text-2xl sm:text-3xl lg:text-4xl text-white font-bold mt-1 sm:mt-2" />
+              <p className="text-xs sm:text-sm font-extrabold uppercase tracking-widest text-purple-hero">
+                <FormattedTitle title={course.title} bracketClassName="ml-2" />
+              </p>
+              <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold font-display leading-tight text-white tracking-tight">
+                {germanContent.h1}
               </h1>
               
               <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mx-auto lg:mx-0 font-sans">
@@ -719,6 +724,11 @@ export default function GermanCourseView({ course, relatedCourses }: GermanCours
           </div>
         </div>
       </section>
+
+      {/* ========================================================= */}
+      {/* LONG-FORM PAGE CONTENT (src/data/course-page-content.ts)  */}
+      {/* ========================================================= */}
+      <CoursePageContent content={germanContent} />
 
       {/* Quote Banner */}
       <section className="bg-section-alt border-b border-card-border py-8 text-center transition-colors duration-300">

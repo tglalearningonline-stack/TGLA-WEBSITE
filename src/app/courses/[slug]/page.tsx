@@ -28,6 +28,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title: course.metaTitle,
     description: course.metaDescription,
+    ...(course.keywords && course.keywords.length > 0 ? { keywords: course.keywords } : {}),
     alternates: {
       canonical: `/courses/${slug}`,
     },
