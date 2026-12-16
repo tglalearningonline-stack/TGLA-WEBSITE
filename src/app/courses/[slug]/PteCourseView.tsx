@@ -630,11 +630,6 @@ export default function PteCourseView({ course, relatedCourses }: PteCourseViewP
         </div>
       </section>
 
-      {/* ========================================================= */}
-      {/* LONG-FORM PAGE CONTENT (src/data/course-page-content.ts)  */}
-      {/* ========================================================= */}
-      <CoursePageContent content={pteContent} />
-
       {/* 2. SECTION 1: WHAT IS PTE & PTE AT A GLANCE */}
       <section id="overview" className="bg-white dark:bg-[#020a16] py-16 sm:py-24 border-b border-slate-200 dark:border-slate-800 transition-colors duration-300">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -1517,6 +1512,11 @@ export default function PteCourseView({ course, relatedCourses }: PteCourseViewP
 
         </div>
       </section>
+
+      {/* ========================================================= */}
+      {/* LONG-FORM PAGE CONTENT (src/data/course-page-content.ts)  */}
+      {/* ========================================================= */}
+      <CoursePageContent content={pteContent} />
 
       {/* 10. RELATED COURSES */}
       <section className="bg-white dark:bg-[#020a16] py-16 sm:py-24 transition-colors duration-300">

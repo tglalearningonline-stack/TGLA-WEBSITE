@@ -477,11 +477,6 @@ export default function SpokenEnglishCourseView({ course, relatedCourses }: Spok
       </section>
 
       {/* ========================================================= */}
-      {/* LONG-FORM PAGE CONTENT (src/data/course-page-content.ts)  */}
-      {/* ========================================================= */}
-      <CoursePageContent content={spokenEnglishContent} />
-
-      {/* ========================================================= */}
       {/* 2. THREE CORE BENEFITS BANNER                             */}
       {/* ========================================================= */}
       <section className="bg-slate-50 dark:bg-[#020c1b] border-b border-card-border py-12 transition-colors duration-300">
@@ -1468,6 +1463,11 @@ export default function SpokenEnglishCourseView({ course, relatedCourses }: Spok
           </div>
         </div>
       </section>
+
+      {/* ========================================================= */}
+      {/* LONG-FORM PAGE CONTENT (src/data/course-page-content.ts)  */}
+      {/* ========================================================= */}
+      <CoursePageContent content={spokenEnglishContent} />
 
       {/* ========================================================= */}
       {/* 11. RELATED COURSES                                       */}

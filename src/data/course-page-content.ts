@@ -888,3 +888,386 @@ export const pteContent: CoursePageContentData = {
     whatsappMessage: "Hi TGLA, I would like to book a free 45-minute consultation for PTE coaching.",
   },
 };
+
+// -------------------------------------------------------------
+// FRENCH
+// -------------------------------------------------------------
+export const frenchContent: CoursePageContentData = {
+  slug: 'french-language',
+  h1: 'Online French Language Classes',
+  intro: [
+    "How would it feel to order coffee in Paris, clear the TEF Canada exam or run a meeting with a French-speaking client? Each of these can become your reality when you stick to online French classes. The team at The Global Language Academy has vast experience in teaching French as a foreign language and understands your situation perfectly. Many Indian students give up within weeks because nobody makes them speak. Here is how we change that.",
+    "Check out this page for an in-depth analysis on how our online French classes in India work, the levels you would clear, what is DELF/DALF and how it helps you.",
+  ],
+  sections: [
+    {
+      id: 'why-learn-french-2026',
+      heading: 'Why Learn French in 2026',
+      blocks: [
+        { type: 'p', text: "French is not a ‘nice to have’ skill any longer. The International Organisation of La Francophonie’s (OIF) report released in March 2026, states that French is the fourth most spoken language in the world and the second most learned foreign language with 396 million speakers and 170 million students respectively. With French, you increase your chances of employment, admission to universities and also qualify for various visas." },
+        { type: 'p', text: "For a pragmatic example, Immigration, Refugees and Citizenship Canada (IRCC) keeps up its French-language category draws in Express Entry until 2026. During January-May 2023, there were 7 draws which invited 30,500 candidates at cut-offs of 393 to 419, while the general Canadian Experience Class draws ran far higher. Niveaux de compétence linguistique canadiens (NCLC) 7 equals an understanding of French and adds up to 50 bonus CRS points if paired with English at Canadian Language Benchmark 5 (CLB 5) or above. That is why our TGLA counsellors make a note of your TEF Canada/TCF Canada exam target on your first day. To know the latest draws and numbers, always refer to IRCC’s official website." },
+        { type: 'p', text: "“French is too hard.” “I will forget it in a month.” “Online classes never work.”" },
+        { type: 'p', text: "We hear these 3 thoughts weekly. TGLA has solutions to these problems. Here’s how we deal with the top 3 issues French learners face." },
+      ],
+    },
+    {
+      id: 'top-3-french-problems',
+      heading: 'Top 3 Problems Faced by French Learners (and How we Address Them)',
+      blocks: [],
+    },
+    {
+      id: 'french-problem-cant-speak',
+      heading: "Problem 1: “I watch lessons, but I still can’t speak.”",
+      level: 3,
+      blocks: [
+        { type: 'p', text: "Not all learning happens through lessons. Many language teaching apps and videos focus on individual words and sentence structures. Speaking to a real person in class is important to build up your oral skills. At TGLA, the trainer fixes a student’s writing and pronunciation issues on the spot. This improves your French in a very structured way." },
+      ],
+    },
+    {
+      id: 'french-problem-which-level',
+      heading: "Problem 2: “Which Level or Certificate do I Actually Need?”",
+      level: 3,
+      blocks: [
+        { type: 'p', text: "Searches like “DELF or TEF?” show the scale of the confusion this creates. The answer to this depends on your goal. Study in France suggests that DELF/DALF is the way to go, while for Canadian PR, the suggestion is TEF Canada/TCF Canada at NCLC 7 or above. In a free consultation, our counsellors identify your goal to a particular level and timeline and provide it to you before you make a financial commitment to a course." },
+      ],
+    },
+    {
+      id: 'french-problem-time-and-cost',
+      heading: "Problem 3: “How long will it take and how much will it cost?”",
+      level: 3,
+      blocks: [
+        { type: 'p', text: "Learners want a clear answer, and many institutes ignore this. The length of our programme is between 2 to 18 months, and it depends on the level you intend to attain. Further down, you will see a table showing each level. The cost of the programme also depends on the level and batch you join, and therefore, our counsellors provide the exact amount after a quick level check, nothing is hidden." },
+      ],
+    },
+    {
+      id: 'french-nine-phase-cycle',
+      heading: 'French Language Training Built on a Nine-Phase Weekly Cycle',
+      blocks: [
+        { type: 'p', text: "Random lessons don’t lead to fluency. Our French language training at TGLA is structured to incorporate nine phases weekly. They include vocabulary, listening, grammar, speaking, reading, writing, pronunciation, cultural activity and review test. You study the Inspire French series from Inspire 1 to Inspire 4, which is accompanied by workbooks, audios and videos, and practice papers for the DELF exam." },
+      ],
+    },
+    {
+      id: 'french-speaking-classes',
+      heading: 'French Speaking Classes That Put You in Conversation From Week One',
+      blocks: [
+        { type: 'p', text: "Of course there are areas beyond speaking that matter as well, like grammar, but speaking, especially in the beginning, can help you land the job and get you understood. That’s why at The Global Language Academy our French speaking classes focus on self-introductions at A1 level, role-plays at A2 level, debates at B1 level and formal presentations and group defense at B2 level. Your trainer corrects your accent in every single class as we keep the groups small." },
+        { type: 'p', text: "Experience matters at TGLA. Ms. Saloni Awasthi, our lead French trainer, holds a master’s degree in French and has over seven years of experience including time in Canada. She specializes in the DELF, DALF and TEF Canada exams and preparation, and knows what the examiners reward." },
+      ],
+    },
+    {
+      id: 'best-online-french-course',
+      heading: 'What makes the best Online French Course?',
+      blocks: [
+        { type: 'p', text: "Every Institute claims to be the best. Instead of going by claims, test each provider against 5 essential checks." },
+        {
+          type: 'ol',
+          items: [
+            'Live classes, not recordings',
+            'A small batch where students speak every day',
+            'A real exam trainer',
+            'Weekly timed mock tests',
+            'Clear pathway to an official certificate',
+          ],
+        },
+        { type: 'p', text: "A course that clears these essential 5 checks is definitely worth considering. TGLA’s live, online French batch is scheduled 7 days a week at your convenience from 7 am to 11 pm. Book your class and the rest is on us." },
+      ],
+    },
+    {
+      id: 'french-levels-syllabus-timeline',
+      heading: 'Online French Language Course in India: Levels, Syllabus and Timeline',
+      blocks: [
+        { type: 'p', text: "Milestones keep the motivation high. We follow the CEFR framework, from A1 to C2 levels, for our online French language course in India. You get a placement test to assess your starting point." },
+        {
+          type: 'table',
+          columns: ['Level', 'What You Learn', 'Typical Duration'],
+          rows: [
+            ['A1', 'Basic words for greetings, numbers, family members, food and directions for a true beginner', '8 weeks'],
+            ['A2', 'Simple ways of talking about daily activities and past events, short dialogues', '8 weeks'],
+            ['B1', 'Talking and expressing opinions, formal letters, and general affairs', '12 weeks'],
+            ['B1 Plus', 'A bridge to upper-intermediate fluency', '8 weeks'],
+            ['B2', 'Formal debate and writing essays', '8 weeks'],
+            ['DALF C1 and C2', 'Advanced tasks and debate', '12 weeks each'],
+          ],
+        },
+        { type: 'p', text: "These durations are estimates. Your starting level, attendance and daily practice will impact your progress." },
+      ],
+    },
+    {
+      id: 'french-diploma-certification',
+      heading: 'Diploma in French Language and Online French Certification Course',
+      blocks: [
+        { type: 'p', text: "It’s proof that matters to employers, universities and immigration offices. For A1 to B2, it’s DELF and for C1 to C2 it’s DALF, both by France Éducation international. Our online French certification course tracks and prepares you for these exams and includes timed mock tests. We also coach TEF Canada and TCF Canada for immigration to Canada. Go through the official websites for latest information." },
+      ],
+    },
+    {
+      id: 'french-classes-delhi-dwarka',
+      heading: 'Our French Classes in Delhi are Held at our Dwarka Campus',
+      blocks: [
+        { type: 'p', text: "Want to study in a classroom? We offer French classes in Delhi at our Dwarka campus which is opposite the metro station and nearby Radisson Blu, Sector 13. Our classes are held Monday through Friday from 10 AM-6 PM. The classes are held in air conditioned classrooms and are situated nearby a library, listening lab and exam simulators. If you are looking for a French language course in Delhi with both modes available, TGLA allows students to choose offline or online learning based on their convenience. Come take a look at our campus." },
+      ],
+    },
+    {
+      id: 'french-classes-delhi-fees',
+      heading: 'French Language Classes in Delhi with Fees: What to Ask Before You Pay',
+      blocks: [
+        { type: 'p', text: "Our pricing policy is meant to be clear. You should always know what you’re paying for. Ask your course provider if the fees include learning materials, mock tests, trainer corrections and a certificate. At TGLA, your counsellor provides a detailed breakdown of fees based on your goals and after a free level assessment. You pay only for what is necessary. To get this process started, you can contact us by WhatsApp." },
+      ],
+    },
+    {
+      id: 'french-careers',
+      heading: 'The Importance of Learning French: Potential Careers',
+      blocks: [
+        { type: 'p', text: "A career in your field of interest is what ultimate French learning should aim for. Those seeking to gain advanced French skills and knowledge to attain university degrees or employment opportunities should consider learning French." },
+        {
+          type: 'ul',
+          boldLead: true,
+          items: [
+            'Canada PR: French-category Express Entry draws + bonus CRS points',
+            'Study in France & Europe: DELF B2 or DALF profiles applications',
+            'MNCs & corporate: Support & negotiation in French',
+            'Hospitality, Tourism & Aviation: French in guest interaction',
+            'Teaching, Translation & Content creation: French with Global Brands & Schools',
+          ],
+        },
+        { type: 'p', text: "Reviews on our course page by learners mention scoring a DELF B1 at 88/100 in their first attempt with our coaching for Canada PR points. At TGLA, results are dependent on your effort, however with the right coaching, the route gets shorter. Book a free session to know more." },
+      ],
+    },
+    {
+      id: 'why-learners-choose-tgla-french',
+      heading: 'Why Learners Choose TGLA for French',
+      blocks: [
+        { type: 'p', text: "With us you get:" },
+        {
+          type: 'ul',
+          items: [
+            'Live online & classroom sessions in Dwarka, 7 days a week',
+            'Limited to 5-7 learners per batch',
+            'Inspire series',
+            'Weekly diagnostic tests',
+            'TEF Canada and TCF Canada coaching',
+            'Free counselling & level assessment',
+          ],
+        },
+        { type: 'p', text: "Numbers strengthen our claim. We have trained over 7000+ learners in over 1500 batches, over 3000 of them have International certifications. Our first attempt success rate for careers is above 90%, and learners rate us 4.9/5. The Global Language Academy is also ISO 9001:2015 certified. Each of these is a reason learners put their trust in us." },
+      ],
+    },
+    {
+      id: 'counsellor-conversation',
+      heading: 'A Quick Chat With Our Counsellor',
+      blocks: [
+        { type: 'p', text: "This is usually what the first conversation looks like, so you know what to expect." },
+        {
+          type: 'chat',
+          lines: [
+            { speaker: 'Student', text: "I work from 9 to 6. Can I really learn French online?" },
+            { speaker: 'Counsellor', text: "Yes. Our online batches run 7 days a week, from 7 am to 11 pm, so you can pick a slot as per your convenience." },
+            { speaker: 'Student', text: "I am, however, concerned that I might just end up listening and not speaking." },
+            { speaker: 'Counsellor', text: "Not to worry, each batch has 5 to 7 students only, and you end up speaking and your trainer corrects you." },
+            { speaker: 'Student', text: "What about my goal of Canadian PR?" },
+            { speaker: 'Counsellor', text: "Yes, we cover that. Our aim is to get you to the NCLC 7 or above with TEF Canada/TCF Canada." },
+            { speaker: 'Student', text: "What next?" },
+            { speaker: 'Counsellor', text: "You must book a free counselling session. This is where your level is checked and your study plan is created." },
+          ],
+        },
+      ],
+    },
+  ],
+  closing: {
+    heading: 'Start Your French Journey This Week',
+    text: "Every week you wait is a week of practice lost. Book your free consultation at TGLA, take a level check and leave with a personal study plan. Call or WhatsApp +91 92179 99511, or write to care@tglalearning.com. Your first confident French sentence is closer than you think.",
+    whatsappMessage: "Hi TGLA, I would like to book a free consultation for the French language course.",
+  },
+};
+
+// -------------------------------------------------------------
+// HOME PAGE
+// -------------------------------------------------------------
+export const homeContent: CoursePageContentData = {
+  slug: 'home',
+  h1: 'Speak a New Language. Clear Your Exam. Step Into a Global Career.',
+  intro: [],
+  sections: [
+    {
+      id: 'home-intro',
+      heading: 'Speak a New Language. Clear Your Exam. Step Into a Global Career.',
+      blocks: [
+        { type: 'p', text: "Are you looking for a foreign language institute in Delhi that provides training and guarantees results? Look no further! The Global Language Academy (TGLA) provides certified training in German, French, Japanese, Spoken English and IELTS/PTE training through small batches and weekly simulation tests. Our academy in Dwarka is rated 4.9/5 by Alumni and trusted by 7,000+ learners across 1,500+ batches. We create customized packages for learners who wish to achieve a German/Canadian Visa or a Japanese Job or anything else that helps our learners conquer their goals!" },
+      ],
+    },
+    {
+      id: 'three-things-people-google',
+      heading: '3 Things People Google Before Joining A Language Class, and How We Answer Them',
+      blocks: [
+        { type: 'p', text: "Our counsellors speak to a lot of learners who have the same apprehensions, and rightfully so. Several language institutes sell promising packages and deliver mediocre training; this is exactly what TGLA aims to close the gap on. Here’s how we answer their concerns." },
+      ],
+    },
+    {
+      id: 'home-problem-attention',
+      heading: "Problem 1: “Will I get real attention, or get lost in a crowd?”",
+      level: 3,
+      blocks: [
+        { type: 'p', text: "At TGLA, every class is limited to 5-7 students, so your trainer checks your essays and corrects your pronunciation in every single class. One student even told us she spoke for 20 minutes straight! Small classes buy you individual focus. A good language school in Delhi should give you this." },
+      ],
+    },
+    {
+      id: 'home-problem-first-attempt',
+      heading: "Problem 2: “Can I clear Goethe, DELF, JLPT, IELTS or PTE on the first attempt?”",
+      level: 3,
+      blocks: [
+        { type: 'p', text: "International exams are costly and anxiety-inducing. We help you with a suite of foreign language courses focused on the goal of preparing you for the international standardized exam. Each course is benchmarked to the standards of Goethe, TELC, DELF, JLPT, IELTS, PTE and similar bodies. You take 8+ full-length, strict time-limit, examiner-graded, mock tests. Our trainers are from Goethe, British Council, and IDP. And our first-attempt success rate is at 90%+." },
+      ],
+    },
+    {
+      id: 'home-problem-which-language',
+      heading: "Problem 3: “Which language and level actually fit my career or visa plan?”",
+      level: 3,
+      blocks: [
+        { type: 'p', text: "It takes months to recover from the wrong course. A student trying to earn TEF Canada gets little benefit from a course aligned with other objectives. That is why each learner at TGLA undergoes a diagnostic baseline assessment to start. This is followed by a 45 minute consultation to map the target exam, level and timeline. Our study and visa advisory includes tuition free German public universities, APS certificate verification and applications for Ausbildung and other professional certifications for Canada, Australia and UK. We provide a score roadmap rather than just a class." },
+      ],
+    },
+    {
+      id: 'foreign-language-courses-delhi',
+      heading: 'Foreign Language Courses in Delhi Designed Around Real Goals',
+      blocks: [
+        { type: 'p', text: "Choose your language and we will take you from the first alphabet to the last certificate. We ensure our courses are level-wise, CEFR aligned to ensure that a beginner is welcome as much as an aspiring professional aiming for a C1 level." },
+        {
+          type: 'table',
+          columns: ['Levels/Target', 'Duration'],
+          rows: [
+            ['German (Goethe/TELC) A1-C2', '2-18 months'],
+            ['French (DELF/TEF) A1-C2', '2-18 months'],
+            ['Japanese (JLPT) N5-N1', '25 lessons + final test'],
+            ['Spoken English (C1 Fluency and Accuracy) A1-C2', '3 months core, 2 months add-on'],
+            ['IELTS (Band 7.5+)', '2-3 months'],
+            ['PTE Academic (Score 79+)', '1-3 months'],
+          ],
+        },
+        { type: 'p', text: "Every batch is kept small at 5-7 students and every course ends with simulation of the real exams. IELTS students get to prepare with Cambridge past papers (Books 1-18) and computer-delivered mocks. For PTE, learners get to practice with the official Pearson prep materials for all 20 task types." },
+      ],
+    },
+    {
+      id: 'why-learners-love-us',
+      heading: 'Why Learners Love Us!',
+      blocks: [
+        { type: 'p', text: "The Global Language Academy has its roots in Ms. Pinki Rana, who, after 20+ years of international education/consulting, realized that the same standard coaching methods, while effective in aiding fluency and achieving scores, were rarely met. Now, 6 years later, TGLA keeps providing world-class language services, is ISO 9001:2015 certified and maintains a 4.9/5 rating for over 50 Google reviews. For a consistent track record of sincere, patient coaches, the institution keeps earning accolades and rightfully so, best foreign language institute in Delhi." },
+      ],
+    },
+    {
+      id: 'faculty-behind-results',
+      heading: 'The Faculty Behind Our Results',
+      blocks: [
+        { type: 'p', text: "You learn from mentors, not unverified tutors. Ms. Harshita Sablania and Ms. Stuti Saran teach German. Ms. Saloni Awasthi and Mr. Akash Yadav, certified French teachers with exposure to Canada, handle DELF, DALF and TEF Canada. Ms. Kashish Ahlawat teaches JLPT N5 to N1. Ms. Hardika teaches IELTS, PTE and Spoken English. Ms. Priya Arora, with 20+ years of experience in admission counselling, leads our admissions counselling services. Mr. Shivank, with 5+ years of experience in study abroad counselling, is an expert in visa support." },
+      ],
+    },
+    {
+      id: 'four-step-method',
+      heading: 'Our 4-step Method',
+      blocks: [
+        { type: 'p', text: "We follow a clear, unambiguous and single-minded methodology in teaching. It is a refined methodology TGLA has developed after 1500+ batches. Each student goes through the same 4 steps." },
+        {
+          type: 'ul',
+          boldLead: true,
+          items: [
+            'Learn: Learn structure and vocabulary, and important grammar through accredited faculty, in a CEFR aligned fashion.',
+            'Practice: Practice through meaningful, contextualized dialogues, and drill important sounds and pronunciations.',
+            'Grow: Prepare through timed, mocks, and evaluative practice for IDP, British Council, and Goethe tests.',
+            'Go Global: Achieve your international education goals. Through preparation for your university SOPs, embassy interviews and helping you obtain your university placement, we go the extra mile to give you the edge.',
+          ],
+        },
+      ],
+    },
+    {
+      id: 'online-or-offline',
+      heading: 'Foreign Language Courses Online or Offline? Choose What Works For You',
+      blocks: [
+        { type: 'p', text: "We understand the constraints of your busy schedule. Weekdays, weekends and evenings, we teach in formats that work for you." },
+      ],
+    },
+    {
+      id: 'home-online-courses',
+      heading: 'Online Courses, Live from Anywhere',
+      level: 3,
+      blocks: [
+        { type: 'p', text: "Our online foreign language courses are interactive, not pre-recorded. We provide whiteboard sessions and live speaking rooms. Also included are recorded lectures, digital assessments and a speaking practice room all available seven days a week from 7 AM to 11 PM. TGLA has mock-tests for Goethe, DELF, JLPT, IELTS and PTE and prepares students for these online. We track our students’ progress on a weekly basis." },
+      ],
+    },
+    {
+      id: 'home-offline-classes',
+      heading: 'Offline Classes near Dwarka Metro',
+      level: 3,
+      blocks: [
+        { type: 'p', text: "For onsite lessons, we are located near the city centre in Sector 12, Dwarka and teach Monday to Friday from 10 AM to 6 PM. Classes are in air-conditioned and sound treated cabins equipped with digital listening and exam simulation labs and testing booths. A library is also available on site. A short metro ride from Dwarka or other areas in Delhi NCR will get you to us." },
+      ],
+    },
+    {
+      id: 'future-of-learning-languages',
+      heading: 'The Future of Learning Foreign Languages',
+      blocks: [
+        { type: 'p', text: "Learning a foreign language in 2026 has become more valuable as a ‘skill’ rather than a ‘bonus’ on your resume. German remains attractive due to factors including tuition-free public universities, vocational training with stipends and other opportunities with the ‘Opportunity Card’ (Chancenkarte) requiring German at least at A2 or B1 levels. French helps to access Canada’s Express Entry and points through the TEF/TCF and also to access France through DELF. Japanese with JLPT offers bilingual project roles in Tokyo while PTE and IELTS remain the key to Australia, U.K, Canada, etc. Digital and computerized formats of assessments are on the rise and our labs simulate the same including IELTS being delivered through a computer and PTE being AI scored." },
+      ],
+    },
+    {
+      id: 'what-learners-are-thinking',
+      heading: 'What Learners Are Thinking',
+      blocks: [
+        { type: 'p', text: "The current learner is busier than ever before. They have three questions; Will this get me a visa or a job? Will I have time for this given my work commitments? Will I actually speak or practice or just take tests? The best foreign language programs address all three questions together. That is why we focus on speaking first along with career guidance and practice for interviews in MNCs." },
+      ],
+    },
+    {
+      id: 'how-to-choose-course',
+      heading: 'How to Choose The Right Foreign Language Course',
+      blocks: [
+        {
+          type: 'ul',
+          boldLead: true,
+          items: [
+            'Batch Size: Look for small batches and don’t be shy to ask about the average class strength.',
+            'Faculty: Ask about the teachers who will be instructing you and their area of specialization.',
+            'Practice tests: Insist on examiner-grade practice tests.',
+            'Counseling: Choose a program which provides foreign language counseling for visa or job goal.',
+          ],
+        },
+        { type: 'p', text: "We hold ourselves up to these four tests. TGLA is happy to be judged against them, and serious learners wanting to evaluate the best institute for foreign language training in India can verify them for themselves during a free consultation. They can ask us any question they have." },
+      ],
+    },
+    {
+      id: 'real-results',
+      heading: 'Real Results from Real Learners',
+      blocks: [
+        {
+          type: 'ul',
+          items: [
+            "“I cleared my Goethe B2 exam on my first attempt and secured admission for my Master’s at the Technical University of Munich!” – Rohit Sen",
+            "“Raised my overall score from 6.0 to 7.5 in just 6 weeks.” – Gaurav Taneja, IELTS",
+            "“Scored 84/90 in my PTE Academic exam!” – Abhishek Sen",
+          ],
+        },
+      ],
+    },
+    {
+      id: 'counsellor-conversation',
+      heading: 'A Short Chat with our Counsellor',
+      blocks: [
+        { type: 'p', text: "This is a typical first chat at our admissions desk." },
+        {
+          type: 'chat',
+          lines: [
+            { speaker: 'Student', text: "Hello Ma’am, I want to learn German for a job in Germany, but I am a complete beginner." },
+            { speaker: 'Counsellor', text: "Welcome! That is a very common starting point. You would begin at A1 in a batch of 5 to 7 students." },
+            { speaker: 'Student', text: "Will I learn to speak or only to write the exam?" },
+            { speaker: 'Counsellor', text: "Both, the classes are speaking first and lessons are given in German with corrections, followed by Goethe style mock tests, each week." },
+            { speaker: 'Student', text: "I work till evening; can I attend classes online?" },
+            { speaker: 'Counsellor', text: "Yes, we have online, weekend and evening classes. You can also come to our Dwarka center." },
+            { speaker: 'Student', text: "What about fees?" },
+            { speaker: 'Counsellor', text: "We provide batch and fee details after a free level assessment. Would you like to book a demo class?" },
+          ],
+        },
+      ],
+    },
+  ],
+  closing: {
+    heading: 'Book Your Free Consultation Today',
+    text: "Your global journey starts with the right skills, and the first step is free. Ms. Priya Arora will provide you level evaluation, answer your queries regarding fee and batches, or you can have a 45 minute personalised session with a lead trainer to get your customized score roadmap. Visit our training centre at Second Floor, Plot No 20, Rd Number 203, Parmanand Colony, Pocket 8, Block B, Sector 12 Dwarka, New Delhi 110078. Call 011 4058 3726, WhatsApp +91 92179 99511 or +91 92176 69511, or email us at care@tglalearning.com.",
+    whatsappMessage: "Hi TGLA, I would like to book a free consultation for a language course.",
+  },
+};

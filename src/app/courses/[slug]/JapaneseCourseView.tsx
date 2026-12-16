@@ -844,11 +844,6 @@ export default function JapaneseCourseView({ course, relatedCourses }: JapaneseC
         </div>
       </section>
 
-      {/* ========================================================= */}
-      {/* LONG-FORM PAGE CONTENT (src/data/course-page-content.ts)  */}
-      {/* ========================================================= */}
-      <CoursePageContent content={japaneseContent} />
-
       {/* Quote Banner */}
       <section className="bg-slate-50 dark:bg-[#020c1b] border-b border-card-border py-8 text-center transition-colors duration-300">
         <div className="max-w-4xl mx-auto px-4">
@@ -1464,6 +1459,11 @@ export default function JapaneseCourseView({ course, relatedCourses }: JapaneseC
           </div>
         </div>
       </section>
+
+      {/* ========================================================= */}
+      {/* LONG-FORM PAGE CONTENT (src/data/course-page-content.ts)  */}
+      {/* ========================================================= */}
+      <CoursePageContent content={japaneseContent} />
 
       {/* RELATED COURSES */}
       <section className="bg-white dark:bg-[#00122E] text-navy py-16 sm:py-24 transition-colors duration-300">

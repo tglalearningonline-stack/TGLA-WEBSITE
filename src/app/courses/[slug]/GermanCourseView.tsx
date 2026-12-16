@@ -725,11 +725,6 @@ export default function GermanCourseView({ course, relatedCourses }: GermanCours
         </div>
       </section>
 
-      {/* ========================================================= */}
-      {/* LONG-FORM PAGE CONTENT (src/data/course-page-content.ts)  */}
-      {/* ========================================================= */}
-      <CoursePageContent content={germanContent} />
-
       {/* Quote Banner */}
       <section className="bg-section-alt border-b border-card-border py-8 text-center transition-colors duration-300">
         <div className="max-w-4xl mx-auto px-4">
@@ -1749,6 +1744,11 @@ export default function GermanCourseView({ course, relatedCourses }: GermanCours
           </div>
         </div>
       </section>
+
+      {/* ========================================================= */}
+      {/* LONG-FORM PAGE CONTENT (src/data/course-page-content.ts)  */}
+      {/* ========================================================= */}
+      <CoursePageContent content={germanContent} />
 
       {/* 9. Related/Alternative courses */}
       <section className="bg-section-alt text-navy py-16 sm:py-24 transition-colors duration-300">

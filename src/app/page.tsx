@@ -38,18 +38,21 @@ import FAQAccordion from '@/components/FAQAccordion';
 import GallerySection from '@/components/layout/GallerySection';
 import HeroBackgroundVideo from '@/components/home/HeroBackgroundVideo';
 import DeferredGoogleMap from '@/components/layout/DeferredGoogleMap';
+import CoursePageContent from '@/components/courses/CoursePageContent';
+import { homeContent } from '@/data/course-page-content';
 
 export const metadata: Metadata = {
   title: {
-    absolute: "The Global Language Academy (TGLA) | German, French, Japanese & IELTS Coaching",
+    absolute: "Foreign Language Institute in Delhi, India | TGLA",
   },
-  description: "Learn German (A1-C2), French, Japanese, Spoken English, IELTS and PTE with The Global Language Academy (TGLA). Certified native & Goethe trainers, interactive batches, and 100% exam preparation in Delhi NCR & online.",
+  description: "Learn German, French, Japanese, Spoken English, IELTS and PTE at TGLA. Small batches, mock tests, online or in Dwarka, Delhi. Book a free consultation.",
+  keywords: ["foreign language institute", "foreign language institute in Delhi", "foreign language institute in India", "foreign language courses in India", "language classes in Dwarka", "online foreign language courses", "The Global Language Academy", "TGLALearning"],
   alternates: {
     canonical: "https://tglalearning.com",
   },
   openGraph: {
-    title: "The Global Language Academy (TGLA) | German, French, Japanese & IELTS Coaching",
-    description: "Learn German (A1-C2), French, Japanese, Spoken English, IELTS and PTE with The Global Language Academy (TGLA). Certified native & Goethe trainers, interactive batches, and 100% exam preparation in Delhi NCR & online.",
+    title: "Foreign Language Institute in Delhi, India | TGLA",
+    description: "Learn German, French, Japanese, Spoken English, IELTS and PTE at TGLA. Small batches, mock tests, online or in Dwarka, Delhi. Book a free consultation.",
     url: "https://tglalearning.com",
     siteName: "The Global Language Academy",
   },
@@ -737,6 +740,11 @@ export default function HomePage() {
 
         </div>
       </section>
+
+      {/* ========================================================= */}
+      {/* LONG-FORM PAGE CONTENT (src/data/course-page-content.ts)  */}
+      {/* ========================================================= */}
+      <CoursePageContent content={homeContent} />
 
       {/* ========================================================= */}
       {/* SECTION 9: FINAL CTA & CAMPUS LOCATION (DISTINCT CONTAINER) */}

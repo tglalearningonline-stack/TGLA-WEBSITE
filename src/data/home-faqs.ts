@@ -55,5 +55,30 @@ export const homeFaqsList: FAQItem[] = [
     id: "hfaq-11",
     question: "Where is TGLA located?",
     answer: "The Global Language Academy operates two central facilities in Dwarka, New Delhi: (1) Training Center: Second Floor, Plot No 20, Rd Number 203, Parmanand Colony, Pocket 8, Block B, Near City Centre, Sector 12 Dwarka, New Delhi 110078. (2) Registered Office: 3rd Floor, Plot No 94, PKT-10, Dwarka Sector 13 (Opposite Metro Station, Near Radisson Blu Hotel), New Delhi 110078."
+  },
+  {
+    id: "hfaq-12",
+    question: "Which languages and exams can I prepare for here?",
+    answer: "You can prepare for German (A1 to C2, Goethe and TELC), French (DELF, DALF and TEF Canada), Japanese (JLPT N5 to N1), Spoken English, IELTS and PTE Academic. At the free consultation you can choose your starting level.",
+  },
+  {
+    id: "hfaq-13",
+    question: "Do you run online and offline batches?",
+    answer: "Yes. Online batches are held live and are available every day. Offline batches are available at our Dwarka training center, Monday to Friday.",
+  },
+  {
+    id: "hfaq-14",
+    question: "Will I get mock tests before the real exam?",
+    answer: "Yes. You will get 8+ full length timed mock tests graded by examiners. There are digital listening and exam simulation labs.",
+  },
+  {
+    id: "hfaq-15",
+    question: "Do you assist students with applications to public universities in Germany or with Ausbildung?",
+    answer: "Yes. We assist with public university admissions, APS certificate verifications, blocked accounts and Ausbildung applications.",
+  },
+  {
+    id: "hfaq-16",
+    question: "How do I book a free consultation?",
+    answer: "You can call 011 4058 3726, message +91 92179 99511 or +91 92176 69511 on WhatsApp, or fill in the form on our website.",
   }
 ];

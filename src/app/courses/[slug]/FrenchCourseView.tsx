@@ -43,6 +43,8 @@ import FAQAccordion from '@/components/FAQAccordion';
 import { FrenchLeadForm } from '@/features/lead-capture/components/CourseEnrollmentForm';
 import FacultyCard from '@/components/FacultyCard';
 import FormattedTitle from '@/components/FormattedTitle';
+import CoursePageContent from '@/components/courses/CoursePageContent';
+import { frenchContent } from '@/data/course-page-content';
 
 interface FrenchCourseViewProps {
   course: Course;
@@ -664,8 +666,11 @@ export default function FrenchCourseView({ course, relatedCourses }: FrenchCours
                 </span>
               </div>
               
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-display leading-tight text-white tracking-tight">
-                <FormattedTitle title={course.title} bracketClassName="text-2xl sm:text-3xl lg:text-4xl text-white font-bold mt-1 sm:mt-2" />
+              <p className="text-xs sm:text-sm font-extrabold uppercase tracking-widest text-purple-hero">
+                <FormattedTitle title={course.title} bracketClassName="ml-2" />
+              </p>
+              <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold font-display leading-tight text-white tracking-tight">
+                {frenchContent.h1}
               </h1>
 
               <div className="p-3.5 bg-gradient-to-r from-purple/30 via-slate-800/60 to-blue-900/30 rounded-xl border border-white/10 text-xs sm:text-sm font-semibold text-slate-200">
@@ -1494,6 +1499,11 @@ export default function FrenchCourseView({ course, relatedCourses }: FrenchCours
           </div>
         </div>
       </section>
+
+      {/* ========================================================= */}
+      {/* LONG-FORM PAGE CONTENT (src/data/course-page-content.ts)  */}
+      {/* ========================================================= */}
+      <CoursePageContent content={frenchContent} />
 
       {/* RELATED COURSES */}
       <section className="bg-slate-50 dark:bg-[#020c1b] text-navy py-16 sm:py-24 transition-colors duration-300">
